@@ -1,0 +1,28 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.zip
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+*.bak
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / Secrets
+.env
+
+# Logs
+*.log
+logs/
+
+# Build
+*.jar
+*.war
+*.ear
